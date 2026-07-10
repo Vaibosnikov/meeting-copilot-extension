@@ -1,0 +1,11 @@
+{
+  "name": "@meeting-copilot/extension",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "echo 'Set up Plasmo or Vite extension workflow next'",
+    "build": "echo 'Build extension next'",
+    "lint": "echo 'Add eslint next'",
+    "test": "echo 'Add tests next'"
+  }
+}

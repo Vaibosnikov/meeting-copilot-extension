@@ -1,0 +1,17 @@
+node_modules
+.pnpm-store
+.next
+out
+build
+dist
+coverage
+.env
+.env.*
+.venv
+__pycache__
+*.pyc
+.DS_Store
+apps/extension/dist
+apps/web/.next
+apps/api/.pytest_cache
+apps/api/.mypy_cache
