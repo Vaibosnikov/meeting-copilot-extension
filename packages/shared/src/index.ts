@@ -1,5 +1,7 @@
-export type TranscriptEvent = {
-  type: 'partial' | 'final'
-  text: string
-  sequence: number
+{
+  "name": "@meeting-copilot/shared",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts"
 }

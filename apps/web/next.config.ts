@@ -1,7 +1,11 @@
-import type { NextConfig } from 'next'
+import type { NextConfig } from "next"
 
 const nextConfig: NextConfig = {
-  reactStrictMode: true
+  reactStrictMode: true,
+  allowedDevOrigins: [
+    "192.168.29.138",
+    "*.192.168.29.138"
+  ]
 }
 
 export default nextConfig

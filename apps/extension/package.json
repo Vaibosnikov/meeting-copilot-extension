@@ -3,9 +3,13 @@
   "private": true,
   "version": "0.1.0",
   "scripts": {
-    "dev": "echo 'Set up Plasmo or Vite extension workflow next'",
-    "build": "echo 'Build extension next'",
-    "lint": "echo 'Add eslint next'",
-    "test": "echo 'Add tests next'"
+    "dev": "echo \"Next step: install Plasmo and run extension dev\"",
+    "build": "echo \"Next step: build MV3 extension bundle\"",
+    "lint": "echo \"Add ESLint\"",
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"Add Vitest\""
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
   }
 }
